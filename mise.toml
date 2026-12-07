@@ -5,4 +5,4 @@
 [tools]
 terraform = "1.17.3"
 consul = "2.1.1"
-prek = "0.6.0"
+prek = "0.6.1"
